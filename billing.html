@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Billing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-body">
+     <div id="header"></div>
+<section class="billing-page">
+
+  <div class="billing-header">
+    <img src="images/alex.png" class="avatar-img" alt="Alex">
+    <a href="#" class="download-link">Download Receipt</a>
+  </div>
+
+  <div class="billing-main">
+
+    <img src="images/vector1.png" class="billing-vector" alt="">
+
+    <div class="billing-cards">
+      <div class="billing-card">
+        <h3>Receipt</h3>
+        <p>Invoice Number: <b>123456789</b></p>
+        <p>Date of Purchase: <b>June 1, 2023</b></p>
+        <p>Item: <b>1-1 Service - Property Inspection</b></p>
+        <hr>
+        <h4>Total Amount: $150</h4>
+      </div>
+
+      <div class="billing-card">
+        <h3>Details</h3>
+        <p>Payment Method: <b>Credit Card ending in 1234</b></p>
+        <p>Billing Address: <b>456 Main Street, Anytown, Pakistan</b></p>
+        <p>Postal Code: <b>12345</b></p>
+      </div>
+    </div>
+
+    <div class="billing-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Invoice Number</th>
+            <th>Date</th>
+            <th>Item</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>INV-001</td>
+            <td>2023-06-01</td>
+            <td>1-1 Service - Inspection</td>
+            <td>$150.00</td>
+            <td>Paid</td>
+          </tr>
+
+          <tr>
+            <td>INV-002</td>
+            <td>2023-06-15</td>
+            <td>Premium Listing Upgrade</td>
+            <td>$50.00</td>
+            <td>Pending</td>
+          </tr>
+
+          <tr>
+            <td>INV-003</td>
+            <td>2023-07-02</td>
+            <td>Featured Property Listing</td>
+            <td>$150.00</td>
+            <td>Due</td>
+          </tr>
+
+          <tr>
+            <td>INV-004</td>
+            <td>2023-07-15</td>
+            <td>Monthly Subscription</td>
+            <td>$100.00</td>
+            <td>Overdue</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
